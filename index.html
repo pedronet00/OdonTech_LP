@@ -22,8 +22,8 @@
     content="OdonTech é o sistema completo de gestão para clínicas odontológicas. Agendamento, prontuário digital, anamnese, controle financeiro e muito mais. Teste grátis por 7 dias.">
 
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" href="odontech-icone.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="odontech-icone.svg">
+  <link rel="icon" href="odontech_logo_horizontal_azul.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="odontech_logo_horizontal_azul.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,8 +40,8 @@
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
       <a href="#" class="nav-logo" aria-label="OdonTech, voltar ao início">
-        <img src="odontech-logo.svg" alt="OdonTech" width="230" height="60" class="logo-dark">
-        <img src="odontech-logo-escuro.svg" alt="" width="230" height="60" class="logo-light">
+        <img src="odontech_logo_horizontal_azul.svg" alt="OdonTech" width="180" height="44" class="logo-dark">
+        <img src="odontech_logo_horizontal_branco.svg" alt="" width="180" height="44" class="logo-light">
       </a>
 
       <nav class="nav-links" aria-label="Principal">
@@ -252,6 +252,37 @@
             <circle cx="12" cy="8" r="4" />
             <path d="M20 21a8 8 0 0 0-16 0" />
           </symbol>
+          <symbol id="i-grid" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="9" rx="1" />
+            <rect x="14" y="3" width="7" height="5" rx="1" />
+            <rect x="14" y="12" width="7" height="9" rx="1" />
+            <rect x="3" y="16" width="7" height="5" rx="1" />
+          </symbol>
+          <symbol id="i-pen" viewBox="0 0 24 24">
+            <path d="M12 20h9" />
+            <path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" />
+          </symbol>
+          <symbol id="i-calcheck" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <path d="M16 2v4M8 2v4M3 10h18m-12 6 2 2 4-4" />
+          </symbol>
+          <symbol id="i-wallet" viewBox="0 0 24 24">
+            <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+            <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+          </symbol>
+          <symbol id="i-refresh" viewBox="0 0 24 24">
+            <path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5" />
+          </symbol>
+          <symbol id="i-alert" viewBox="0 0 24 24">
+            <path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3" />
+            <path d="M12 9v4M12 17h.01" />
+          </symbol>
+          <symbol id="i-phone" viewBox="0 0 24 24">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
+          </symbol>
+          <symbol id="i-msg" viewBox="0 0 24 24">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z" />
+          </symbol>
           <symbol id="i-tooth" viewBox="0 0 24 24">
             <path
               d="M7 3c-2.5 0-4 1.8-4 4.5 0 2.4 1 4 1.6 6 .5 1.8.8 7.5 2.6 7.5 1.4 0 1.5-3 2-5 .3-1.2 1-1.5 1.8-1.5s1.5.3 1.8 1.5c.5 2 .6 5 2 5 1.8 0 2.1-5.7 2.6-7.5.6-2 1.6-3.6 1.6-6C21 4.8 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z" />
@@ -269,7 +300,12 @@
         <div class="tour-grid">
           <!-- Textos que conduzem a rolagem -->
           <ol class="tour-steps">
-            <li class="tour-step is-active" data-screen="agenda" data-agenda="lista">
+            <li class="tour-step is-active" data-screen="inicio">
+              <h3>O dia da clínica logo ao entrar</h3>
+              <p>A tela inicial mostra a agenda de hoje com o próximo paciente, quanto já entrou no mês, quem ainda
+                precisa confirmar a consulta de amanhã e os pacientes que estão há meses sem voltar.</p>
+            </li>
+            <li class="tour-step" data-screen="agenda" data-agenda="lista">
               <h3>A semana da clínica em uma lista</h3>
               <p>Veja as consultas de cada dia em lista ou em grade e filtre por profissional. Confirme o paciente
                 direto na linha da consulta e acompanhe ao lado quantas estão a confirmar, confirmadas ou com falta.</p>
@@ -295,7 +331,6 @@
               <p>Busque pelo nome e abra o prontuário, a anamnese ou as finanças do paciente pelo menu de ações. Pelo
                 <strong>Link anamnese</strong>, o próprio paciente preenche a ficha no celular antes da consulta.
               </p>
-              <p class="tour-note">O link de anamnese está nos planos Pro e Ultra.</p>
             </li>
             <li class="tour-step" data-screen="prontuario">
               <h3>O histórico clínico em linha do tempo</h3>
@@ -304,7 +339,7 @@
             </li>
             <li class="tour-step" data-screen="profissionais">
               <h3>A equipe, cada um com o acesso certo</h3>
-              <p>Cadastre os dentistas com CRO e defina o papel de cada pessoa. A recepção agenda e recebe, o
+              <p>Cadastre os profissionais (o CRO é opcional) e a secretária. A secretária agenda e recebe, o
                 profissional atende, e ninguém vê o que não precisa.</p>
             </li>
           </ol>
@@ -314,7 +349,7 @@
             <div class="screen tour-screen">
               <div class="screen-bar">
                 <span class="dots"><i></i><i></i><i></i></span>
-                <span class="url">sistema.odontech.app.br/<b id="tourPath">agenda</b></span>
+                <span class="url">sistema.odontech.app.br/<b id="tourPath">dashboard</b></span>
               </div>
               <div class="app-viewport" id="appViewport">
                 <div class="app" id="app" aria-label="Demonstração interativa do sistema OdonTech com dados fictícios">
@@ -329,7 +364,10 @@
                       <span>Gestão odontológica</span>
                     </div>
                     <nav class="app-nav">
-                      <button type="button" data-go="agenda" class="on"><svg class="ic">
+                      <button type="button" data-go="inicio" class="on"><svg class="ic">
+                          <use href="#i-grid" />
+                        </svg>Início</button>
+                      <button type="button" data-go="agenda"><svg class="ic">
                           <use href="#i-cal" />
                         </svg>Agenda</button>
                       <button type="button" data-go="financeiro"><svg class="ic">
@@ -344,20 +382,133 @@
                       <button type="button" tabindex="-1"><svg class="ic">
                           <use href="#i-gear" />
                         </svg>Configurações</button>
+                      <button type="button" tabindex="-1"><svg class="ic">
+                          <use href="#i-user" />
+                        </svg>Meu perfil</button>
                       <button type="button" tabindex="-1" class="out"><svg class="ic">
                           <use href="#i-logout" />
-                        </svg>Sair do sistema</button>
+                        </svg>Sair do Sistema</button>
                     </nav>
                     <div class="app-me">
-                      <span class="av">R</span>
-                      <span><strong>Recepção</strong>Clínica Sorriso Vivo</span>
+                      <span class="av">H</span>
+                      <span><strong>Helena Duarte</strong>Clínica Sorriso Vivo</span>
                     </div>
                   </aside>
 
                   <div class="app-main">
 
+                    <!-- INÍCIO (dashboard) -->
+                    <section class="scr scr-inicio is-on" data-screen="inicio">
+                      <header class="db-head">
+                        <div>
+                          <h4>Boa tarde, Helena</h4>
+                          <p>quarta-feira, 30 de setembro</p>
+                        </div>
+                        <span class="db-refresh"><svg class="ic xs">
+                            <use href="#i-refresh" />
+                          </svg>Atualizado às 14:32</span>
+                      </header>
+
+                      <div class="db-alerta">
+                        <svg class="ic sm">
+                          <use href="#i-alert" />
+                        </svg>
+                        <span>1 agendamento de amanhã ainda não foi confirmado.</span>
+                        <b>Ver lista</b>
+                      </div>
+
+                      <div class="db-kpis">
+                        <div class="panel db-kpi">
+                          <span class="db-kpi-label"><svg class="ic sm">
+                              <use href="#i-calcheck" />
+                            </svg>Agendamentos hoje</span>
+                          <strong>3</strong>
+                          <small>1 a confirmar · 1 em atendimento · 1 atendido</small>
+                        </div>
+                        <div class="panel db-kpi">
+                          <span class="db-kpi-label"><svg class="ic sm">
+                              <use href="#i-users" />
+                            </svg>Pacientes</span>
+                          <strong>128</strong>
+                          <small>+6 este mês · 9 no mês anterior</small>
+                        </div>
+                        <div class="panel db-kpi">
+                          <span class="db-kpi-label"><svg class="ic sm">
+                              <use href="#i-trend" />
+                            </svg>Recebido no mês</span>
+                          <strong>R$ 16.980,00</strong>
+                          <small class="db-up">↑ +12,4% vs. mês anterior</small>
+                        </div>
+                        <div class="panel db-kpi">
+                          <span class="db-kpi-label"><svg class="ic sm">
+                              <use href="#i-wallet" />
+                            </svg>A receber em 30 dias</span>
+                          <strong>R$ 3.240,00</strong>
+                        </div>
+                      </div>
+
+                      <div class="db-grid">
+                        <div class="panel db-bloco">
+                          <div class="db-bloco-head">
+                            <h5><svg class="ic sm">
+                                <use href="#i-cal" />
+                              </svg>Agenda de hoje</h5>
+                            <span class="db-link" data-go="agenda" role="button" tabindex="0">Abrir agenda</span>
+                          </div>
+                          <div class="db-proximo">
+                            <div class="db-proximo-hora"><small>Próximo</small><strong>15:30</strong></div>
+                            <div class="db-proximo-info">
+                              <strong>Fernanda Lopes</strong>
+                              <span>com Dra. Lívia Amaral · até 16:00</span>
+                            </div>
+                            <span class="btn-app btn-app-sm">Ver agendamento</span>
+                          </div>
+                          <ul class="db-lista">
+                            <li class="passou"><span class="db-hora">08:30–09:00</span><span class="db-quem"><strong>João
+                                  Pedro Vasconcelos</strong><small>Dr. Rafael Quintino</small></span><span
+                                class="ag-chip st-atendido">Atendido</span></li>
+                            <li class="passou"><span class="db-hora">10:00–11:00</span><span
+                                class="db-quem"><strong>Mariana Souza Rocha</strong><small>Dra. Helena
+                                  Duarte</small></span><span class="ag-chip st-atendimento">Em atendimento</span></li>
+                            <li><span class="db-hora">15:30–16:00</span><span class="db-quem"><strong>Fernanda
+                                  Lopes</strong><small>Dra. Lívia Amaral</small></span><span
+                                class="ag-chip st-confirmar">A confirmar</span></li>
+                          </ul>
+                        </div>
+
+                        <div class="panel db-bloco">
+                          <div class="db-bloco-head">
+                            <h5><svg class="ic sm">
+                                <use href="#i-cal" />
+                              </svg>Próximos 7 dias</h5>
+                          </div>
+                          <div class="db-chart">
+                            <span style="--h:40%"><b>2</b><i></i>qui<small>01/10</small></span>
+                            <span style="--h:0%"><b>0</b><i></i>sex<small>02/10</small></span>
+                            <span style="--h:0%"><b>0</b><i></i>sáb<small>03/10</small></span>
+                            <span style="--h:0%"><b>0</b><i></i>dom<small>04/10</small></span>
+                            <span style="--h:100%"><b>5</b><i></i>seg<small>05/10</small></span>
+                            <span style="--h:80%"><b>4</b><i></i>ter<small>06/10</small></span>
+                            <span style="--h:60%"><b>3</b><i></i>qua<small>07/10</small></span>
+                          </div>
+                          <div class="db-confirmar">
+                            <h6>Confirmar para amanhã</h6>
+                            <div class="db-linha"><span class="db-quem"><strong>09:00 · Roberto
+                                  Takeda</strong><small>Dra. Helena Duarte</small></span><span class="db-acts"><i><svg
+                                    class="ic xs">
+                                    <use href="#i-phone" />
+                                  </svg></i><i class="wa"><svg class="ic xs">
+                                    <use href="#i-msg" />
+                                  </svg></i></span><span class="db-btn-sm"><svg class="ic xs">
+                                  <use href="#i-check" />
+                                </svg>Confirmar</span></div>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+
                     <!-- AGENDA -->
-                    <section class="scr scr-agenda is-on" data-screen="agenda" id="agenda">
+                    <section class="scr scr-agenda" data-screen="agenda" id="agenda">
                       <header class="ag-head">
                         <div class="ag-title" id="agTitle"></div>
                         <div class="ag-nav">
@@ -381,7 +532,7 @@
                         </div>
                         <button type="button" class="btn-app" data-ag="new"><svg class="ic sm">
                             <use href="#i-plus" />
-                          </svg>Novo agendamento</button>
+                          </svg>Novo Agendamento</button>
                       </header>
                       <div class="ag-body" id="agBody">
                         <aside class="ag-left">
@@ -407,7 +558,7 @@
                     <section class="scr" data-screen="financeiro">
                       <header class="scr-head">
                         <div>
-                          <h4>Dashboard financeiro</h4>
+                          <h4>Dashboard Financeiro</h4>
                           <p>Acompanhe a saúde financeira da sua clínica em 2026</p>
                         </div>
                         <div class="scr-tools">
@@ -448,7 +599,7 @@
                         <div class="panel">
                           <h5><svg class="ic sm">
                               <use href="#i-pie" />
-                            </svg>Formas de pagamento</h5>
+                            </svg>Formas de Pagamento</h5>
                           <div class="bar-item">
                             <div><span>PIX</span><span>R$ 9.320,00 (50.0%)</span></div><i
                               style="--w:50%;--c:#0c7fc0"></i>
@@ -469,7 +620,7 @@
                         <div class="panel">
                           <h5><svg class="ic sm">
                               <use href="#i-case" />
-                            </svg>Receita por profissional</h5>
+                            </svg>Receita por Profissional</h5>
                           <div class="pro-row"><span class="av">H</span><span><strong>Helena Duarte</strong>Profissional
                               da saúde</span><span class="pro-v">R$ 9.880,00<small>+ 53.0%</small></span></div>
                           <div class="pro-row"><span class="av">R</span><span><strong>Rafael
@@ -483,7 +634,7 @@
                       <div class="panel cat-panel">
                         <h5><svg class="ic sm">
                             <use href="#i-cal" />
-                          </svg>Distribuição por categorias de atendimento</h5>
+                          </svg>Distribuição por Categorias de Atendimento</h5>
                         <div class="cats">
                           <div class="cat"><span>Procedimento</span><strong>R$ 14.290,00</strong><em>76.7%</em></div>
                           <div class="cat"><span>Consulta</span><strong>R$ 4.350,00</strong><em>23.3%</em></div>
@@ -500,7 +651,7 @@
                         </div>
                         <span class="btn-app"><svg class="ic sm">
                             <use href="#i-userplus" />
-                          </svg>Novo paciente</span>
+                          </svg>Novo Paciente</span>
                       </header>
                       <div class="panel table-panel">
                         <label class="search">
@@ -611,12 +762,12 @@
                         </svg>Voltar para pacientes</span>
                       <header class="scr-head">
                         <div>
-                          <h4>Prontuário de Mariana Souza Rocha</h4>
+                          <h4>Prontuário - Mariana Souza Rocha</h4>
                           <p>Histórico clínico e documentos digitais do paciente</p>
                         </div>
                         <span class="btn-app"><svg class="ic sm">
                             <use href="#i-fileplus" />
-                          </svg>Novo atendimento</span>
+                          </svg>Novo Atendimento</span>
                       </header>
                       <div class="panel patient-card">
                         <span class="av av-lg">M</span>
@@ -648,9 +799,11 @@
                       </div>
                       <div class="tabs"><span class="on"><svg class="ic sm">
                             <use href="#i-pulse" />
-                          </svg>Linha do tempo</span><span><svg class="ic sm">
+                          </svg>Linha do Tempo</span><span><svg class="ic sm">
                             <use href="#i-file" />
-                          </svg>Arquivos e exames</span></div>
+                          </svg>Arquivos e Exames</span><span><svg class="ic sm">
+                            <use href="#i-pen" />
+                          </svg>Assinaturas <em class="tab-count">1</em></span></div>
                       <div class="tl">
                         <article class="tl-item">
                           <span class="tl-ic"><svg class="ic">
@@ -663,7 +816,7 @@
                               </svg>14/09/2026 <svg class="ic xs">
                                 <use href="#i-user" />
                               </svg>Dra. Helena Duarte</span>
-                            <span class="meta">Cadastrado por Juliana (recepção) em 14/09/2026 às 15:02</span><span
+                            <span class="meta">Cadastrado por Juliana (secretária) em 14/09/2026 às 15:02</span><span
                               class="meta"><b>Valor:</b> R$ 280,00</span>
                             <p>Restauração em resina composta, dente 36, face oclusal.</p>
                           </div>
@@ -694,12 +847,22 @@
                       <header class="scr-head">
                         <div>
                           <h4>Profissionais</h4>
-                          <p>Gerencie os dentistas e profissionais da clínica</p>
+                          <p>Gerencie os dentistas, profissionais e secretárias da clínica</p>
                         </div>
-                        <span class="btn-app"><svg class="ic sm">
-                            <use href="#i-userplus" />
-                          </svg>Novo profissional</span>
+                        <div class="scr-tools">
+                          <span class="btn-app btn-app-2"><svg class="ic sm">
+                              <use href="#i-clip" />
+                            </svg>Nova Secretária</span>
+                          <span class="btn-app"><svg class="ic sm">
+                              <use href="#i-userplus" />
+                            </svg>Novo Profissional</span>
+                        </div>
                       </header>
+                      <div class="tabs"><span class="on"><svg class="ic sm">
+                            <use href="#i-steth" />
+                          </svg>Profissionais</span><span><svg class="ic sm">
+                            <use href="#i-clip" />
+                          </svg>Secretárias</span></div>
                       <div class="panel table-panel">
                         <label class="search">
                           <svg class="ic sm">
@@ -711,9 +874,8 @@
                           <thead>
                             <tr>
                               <th>Nome</th>
-                              <th>E-mail</th>
+                              <th>Email</th>
                               <th>CRO</th>
-                              <th>Papel</th>
                               <th class="r">Ações</th>
                             </tr>
                           </thead>
@@ -724,7 +886,6 @@
                                   </svg>Helena Duarte</strong></td>
                               <td>helena@sorrisovivo.com.br</td>
                               <td>SP 84213</td>
-                              <td><span class="chip">Administradora</span></td>
                               <td class="r"><span class="kebab"><svg class="ic">
                                     <use href="#i-dots" />
                                   </svg></span></td>
@@ -735,7 +896,6 @@
                                   </svg>Rafael Quintino</strong></td>
                               <td>rafael@sorrisovivo.com.br</td>
                               <td>SP 91507</td>
-                              <td><span class="chip">Dentista</span></td>
                               <td class="r"><span class="kebab"><svg class="ic">
                                     <use href="#i-dots" />
                                   </svg></span></td>
@@ -746,18 +906,16 @@
                                   </svg>Lívia Amaral</strong></td>
                               <td>livia@sorrisovivo.com.br</td>
                               <td>SP 102388</td>
-                              <td><span class="chip">Dentista</span></td>
                               <td class="r"><span class="kebab"><svg class="ic">
                                     <use href="#i-dots" />
                                   </svg></span></td>
                             </tr>
                             <tr>
                               <td><strong class="with-ic"><svg class="ic sm">
-                                    <use href="#i-user" />
-                                  </svg>Juliana Prado</strong></td>
-                              <td>recepcao@sorrisovivo.com.br</td>
+                                    <use href="#i-steth" />
+                                  </svg>Thiago Ramos</strong></td>
+                              <td>thiago@sorrisovivo.com.br</td>
                               <td>—</td>
-                              <td><span class="chip chip-soft">Recepção</span></td>
                               <td class="r"><span class="kebab"><svg class="ic">
                                     <use href="#i-dots" />
                                   </svg></span></td>
@@ -783,50 +941,44 @@
       <div class="wrap">
         <div class="plans-intro">
           <h2>Planos</h2>
-          <p>Todos com 7 dias grátis e sem cartão de crédito para testar. Você pode trocar de plano quando quiser.</p>
+          <p>Um plano só, com tudo incluso. Escolha a periodicidade: quanto maior o ciclo, menor o valor por mês.</p>
         </div>
 
-        <div class="plan-table">
-          <article class="plan" id="plan-basico">
-            <h3>Básico</h3>
-            <p class="price"><span class="cur">R$</span>59,90<span class="per">/mês</span></p>
-            <p class="limits">Até 3 profissionais<br>Até 100 pacientes cadastrados</p>
-            <ul>
-              <li>Agenda e atendimentos</li>
-              <li>Controle financeiro</li>
-              <li>Gestão de equipe por papéis</li>
-              <li class="off">Sem autocadastro com anamnese digital</li>
-            </ul>
-            <a href="https://sistema.odontech.app.br/registro" class="btn btn-quiet">Testar o Básico</a>
-          </article>
+        <article class="plan plan-pro plan-single" id="plan-odontech">
+          <div class="plan-buy">
+            <h3>OdonTech</h3>
 
-          <article class="plan plan-pro" id="plan-pro">
-            <p class="plan-tag">O mais escolhido</p>
-            <h3>Pro</h3>
-            <p class="price"><span class="cur">R$</span>89,90<span class="per">/mês</span></p>
-            <p class="limits">Até 10 profissionais<br>Até 200 pacientes cadastrados</p>
-            <ul>
-              <li>Agenda e atendimentos</li>
-              <li>Controle financeiro</li>
-              <li>Gestão de equipe por papéis</li>
-              <li><strong>Autocadastro com anamnese digital</strong></li>
-            </ul>
-            <a href="https://sistema.odontech.app.br/registro" class="btn btn-primary">Testar o Pro</a>
-          </article>
+            <div class="cycle" role="radiogroup" aria-label="Periodicidade da cobrança">
+              <button type="button" role="radio" aria-checked="false" data-cycle="mensal">Mensal</button>
+              <button type="button" role="radio" aria-checked="false" data-cycle="semestral">Semestral</button>
+              <button type="button" role="radio" aria-checked="true" data-cycle="anual">Anual</button>
+            </div>
 
-          <article class="plan" id="plan-ultra">
-            <h3>Ultra</h3>
-            <p class="price"><span class="cur">R$</span>119,90<span class="per">/mês</span></p>
-            <p class="limits">Profissionais sem limite<br>Pacientes sem limite</p>
+            <p class="plan-tag" id="planTag">A opção mais econômica</p>
+            <p class="price"><span class="cur">R$</span><span id="planPrice">89,90</span><span
+                class="per">/mês</span></p>
+            <p class="billing" id="planBilling" aria-live="polite">Cobrado R$ 1.078,80 por ano</p>
+
+            <a href="https://sistema.odontech.app.br/registro" class="btn btn-primary">Começar teste grátis</a>
+            <p class="plan-trial">7 dias grátis, sem cartão de crédito.</p>
+          </div>
+
+          <div class="plan-includes">
+            <p class="limits">Pacientes ilimitados<br>Até 15 profissionais ativos inclusos</p>
             <ul>
               <li>Agenda e atendimentos</li>
+              <li>Prontuário e anamnese digital</li>
+              <li><strong>Autocadastro do paciente com anamnese pelo link</strong></li>
               <li>Controle financeiro</li>
-              <li>Gestão de equipe por papéis</li>
-              <li>Autocadastro com anamnese digital</li>
+              <li>Gestão de equipe por perfis</li>
+              <li>Arquivos e exames do paciente</li>
+              <li><strong>Termos de procedimento assinados digitalmente</strong>, com PDF gerado e verificação de
+                integridade</li>
             </ul>
-            <a href="https://sistema.odontech.app.br/registro" class="btn btn-quiet">Testar o Ultra</a>
-          </article>
-        </div>
+            <p class="plan-extra">Precisa de mais de 15 profissionais? Cada profissional ativo adicional custa
+              R$ 10/mês.</p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -885,13 +1037,22 @@
           </details>
           <details id="faq-2">
             <summary>O que acontece depois dos 7 dias de teste?</summary>
-            <p>Você escolhe o plano que mais se encaixa na sua clínica e continua usando normalmente. Seus dados são
-              mantidos e nada se perde.</p>
+            <p>Você escolhe a periodicidade, informa CPF ou CNPJ para a cobrança e continua usando normalmente. Seus
+              dados são mantidos e nada se perde.</p>
           </details>
           <details id="faq-3">
-            <summary>Posso trocar de plano depois?</summary>
-            <p>Sim. Você pode subir ou descer de plano a qualquer momento, sem burocracia. A mudança vale a partir do
-              próximo ciclo de cobrança.</p>
+            <summary>Posso escolher entre mensal, semestral ou anual?</summary>
+            <p>Sim. Você escolhe a periodicidade e pode trocá-la à vontade durante os 7 dias de teste. Quanto maior o
+              ciclo, menor o valor por mês.</p>
+          </details>
+          <details id="faq-6">
+            <summary>Tem limite de pacientes ou profissionais?</summary>
+            <p>Pacientes são ilimitados. O plano inclui até 15 profissionais ativos, e cada profissional adicional custa
+              R$ 10/mês.</p>
+          </details>
+          <details id="faq-7">
+            <summary>Sou dentista autônomo, sem CNPJ. Posso usar?</summary>
+            <p>Pode, sim. O cadastro aceita CPF, então você usa o OdonTech normalmente mesmo sem ter uma empresa aberta.</p>
           </details>
           <details id="faq-4">
             <summary>Meus dados e os dos meus pacientes estão seguros?</summary>
@@ -931,8 +1092,8 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a href="#" class="nav-logo"><img src="odontech-logo.svg" alt="OdonTech" width="180"
-          height="47"></a>
+      <a href="#" class="nav-logo"><img src="odontech_logo_horizontal_azul.svg" alt="OdonTech" width="164"
+          height="40"></a>
       <nav aria-label="Rodapé">
         <a href="#como-funciona">Como funciona</a>
         <a href="#planos">Planos</a>
@@ -977,6 +1138,42 @@
     items.forEach(d => d.addEventListener('toggle', () => {
       if (d.open) items.forEach(o => { if (o !== d) o.open = false; });
     }));
+
+    // Planos: seletor de periodicidade
+    (() => {
+      const cycles = {
+        mensal: { price: '109,90', billing: 'Cobrado R$ 109,90 todo mês', tag: '' },
+        semestral: { price: '99,90', billing: 'Cobrado R$ 599,40 a cada 6 meses', tag: '' },
+        anual: { price: '89,90', billing: 'Cobrado R$ 1.078,80 por ano', tag: 'A opção mais econômica' }
+      };
+      const btns = [...document.querySelectorAll('.cycle [data-cycle]')];
+      const price = document.getElementById('planPrice');
+      const billing = document.getElementById('planBilling');
+      const tag = document.getElementById('planTag');
+      const select = (btn, focus) => {
+        const c = cycles[btn.dataset.cycle];
+        btns.forEach(b => {
+          const on = b === btn;
+          b.setAttribute('aria-checked', on);
+          b.tabIndex = on ? 0 : -1;
+        });
+        price.textContent = c.price;
+        billing.textContent = c.billing;
+        tag.textContent = c.tag;
+        tag.hidden = !c.tag;
+        if (focus) btn.focus();
+      };
+      btns.forEach((b, i) => {
+        b.addEventListener('click', () => select(b));
+        b.addEventListener('keydown', e => {
+          const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+          if (!d) return;
+          e.preventDefault();
+          select(btns[(i + d + btns.length) % btns.length], true);
+        });
+      });
+      select(btns.find(b => b.getAttribute('aria-checked') === 'true'));
+    })();
     // ---------- Tour do sistema ----------
     (() => {
       const app = document.getElementById('app');
@@ -988,7 +1185,7 @@
       const menu = document.getElementById('actionMenu');
       const toast = document.getElementById('appToast');
       const APP_W = 1000;
-      let current = 'agenda';
+      let current = 'inicio';
       let lastStep = -1;
       let menuTimer, toastTimer;
 
@@ -1010,7 +1207,7 @@
         });
         const navName = name === 'prontuario' ? 'pacientes' : name;
         navBtns.forEach(b => b.classList.toggle('on', b.dataset.go === navName));
-        path.textContent = name === 'prontuario' ? 'pacientes/mariana-rocha' : name;
+        path.textContent = { prontuario: 'pacientes/mariana-rocha', inicio: 'dashboard' }[name] || name;
         closeMenu();
         if (name === 'pacientes' && fromScroll) {
           // Na rolagem, abre o menu de ações da primeira paciente para mostrar o que dá para fazer
