@@ -1,0 +1,11 @@
+name: odontech-lp
+services:
+  odontech_lp:
+    build: .
+    container_name: odontech_lp
+    restart: unless-stopped
+    networks: [infra]
+
+networks:
+  infra:
+    external: true
